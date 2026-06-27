@@ -1,17 +1,15 @@
 import { initializeApp } from "firebase/app";
-import {
-  getAuth,
-  GoogleAuthProvider
-} from "firebase/auth";
+import { getAuth, GoogleAuthProvider } from "firebase/auth";
 import { getFirestore } from "firebase/firestore";
 
 const firebaseConfig = {
-  apiKey: "YOUR_API_KEY",
-  authDomain: "YOUR_PROJECT.firebaseapp.com",
-  projectId: "YOUR_PROJECT",
-  storageBucket: "YOUR_PROJECT.appspot.com",
-  messagingSenderId: "XXXXXXXX",
-  appId: "XXXXXXXX"
+  apiKey: "AIzaSyAT_EDvKtCByxOZNHgtr7X6SAbfMDTMpd4",
+  authDomain: "chat-app-3092b.firebaseapp.com",
+  projectId: "chat-app-3092b",
+  storageBucket: "chat-app-3092b.firebasestorage.app",
+  messagingSenderId: "98360547912",
+  appId: "1:98360547912:web:d35eb3589d117a5c89567d",
+  measurementId: "G-72W2B7YK3F",
 };
 
 const app = initializeApp(firebaseConfig);
